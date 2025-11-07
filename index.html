@@ -13,28 +13,27 @@
 <body>
     <div class="d-flex flex-column justify-content-center align-items-center vh-100">
         <div class="text-center">
-            <h1 class="display-4 fw-bold">
+            <h1 id="timer" class="display-4 fw-bold">
                 0
             </h1>
             <div id="numbers-instructions">
-                <p class="instructions">Impara i numeri a memoria</p>
-                 <p  class="numbers"></p>
-                <!-- Inserisci tutti i numeri che ricordi (l'ordine non &egrave; imporante) -->
+                <p id="instructions">Impara i numeri a memoria</p>
+                 <div id="numbers" class="d-flex flex-row justify-content-center align-items-center gap-5"></div>
             </div>
-            <div class="d-flex justify-content-center gap-2 mb-3 appears-30">
+            <div id="answer" class="d-flex justify-content-center gap-2 mb-3">
                 <input id="number-1" type="number">
                 <input id="number-2" type="number">
                 <input id="number-3" type="number">
                 <input id="number-4" type="number">
                 <input id="number-5" type="number">
             </div>
-            <button class="btn btn-primary">Conferma</button>
+            <button id="button" class="btn btn-primary">
+                Conferma
+            </button>
 
-            <p id="result" class="mt-2">asdfasfd</p>
+            <p id="result" class="mt-2">TEST</p>
         </div>
     </div>
-
-
 
     <script src="./js/script.js"></script>
 </body>
